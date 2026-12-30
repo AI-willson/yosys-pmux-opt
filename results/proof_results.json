@@ -1,0 +1,173 @@
+{
+  "test1": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 222,
+        "zero_added": 216,
+        "explicit_ones": 1
+      },
+      "gate": {
+        "state_bits": 222,
+        "zero_added": 0,
+        "explicit_ones": 0
+      }
+    },
+    "cfg": "9020199997574a08058d6e681810c3acb58b77f998bd212b1d1a0da0300bdbc6",
+    "post_sha256": "46493370429a0635ac18fa01171cd57d2ccd77a8f6e4cc0f3774e1e0cba2e8fe",
+    "rtl_sha256": "2d2dba011b0e8799d0de3790b69b7f01c6eb6ac665c4321b57b0378a4972fd13"
+  },
+  "test2": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 0,
+        "zero_added": 0,
+        "explicit_ones": 0
+      },
+      "gate": {
+        "state_bits": 0,
+        "zero_added": 0,
+        "explicit_ones": 0
+      }
+    },
+    "cfg": "6a6588b5d450f767d503432294f1fb4afbbedada78b1638c37dafbf8acaa560d",
+    "post_sha256": "1164c65572efefb7c610de87dbd080cdbd1f7327de204a68082b2c12963995fd",
+    "rtl_sha256": "e43c9b437071488551caf3121e227e86f4fe3190751f245beac3b7ecc3fdb146"
+  },
+  "test3": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 17,
+        "zero_added": 17,
+        "explicit_ones": 0
+      },
+      "gate": {
+        "state_bits": 14,
+        "zero_added": 0,
+        "explicit_ones": 0
+      }
+    },
+    "cfg": "7823879edd20c5f6eb8c76ef103485db4f9607c06ca760ac47f9928f8cf8c990",
+    "post_sha256": "21922f7991ee80e39999b30a16fcfc599455060f55760ff7c9b62d0fbb89a8c6",
+    "rtl_sha256": "1551b9212622ccef6019d6e77de2c43dc8c80d267957b55a42121f34a08780e9"
+  },
+  "test4": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 10,
+        "zero_added": 10,
+        "explicit_ones": 0
+      },
+      "gate": {
+        "state_bits": 10,
+        "zero_added": 0,
+        "explicit_ones": 1
+      }
+    },
+    "cfg": "311d748a949e9c5415d2c7577e884ca556b6df297230281820214de9b97db216",
+    "post_sha256": "5462fc722575e167b965105221a33d5a2ada559f6e07498d1add535de5ec5338",
+    "rtl_sha256": "c0c5042928bd6bf568e2b7fb2193f2b6db9c4193ba3a5378fc50a331d43422d7"
+  },
+  "pmux_case01_balanced": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 12,
+        "zero_added": 12,
+        "explicit_ones": 0
+      },
+      "gate": {
+        "state_bits": 12,
+        "zero_added": 0,
+        "explicit_ones": 0
+      }
+    },
+    "cfg": "6a387c0c2671ba35ed24c412d3078c0d20326dca2b546dbfa5c6d0366e13222e",
+    "post_sha256": "6c88173069f7c7345002c2eb12b5b2a18de409a09741bef5a16fbb6717b90680",
+    "rtl_sha256": "463263f4b265cbad3b634d69d316cd29e7ea0a62f91ee396dbeeecf7df5c7343"
+  },
+  "pmux_case02_pipeline": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 24,
+        "zero_added": 24,
+        "explicit_ones": 0
+      },
+      "gate": {
+        "state_bits": 24,
+        "zero_added": 0,
+        "explicit_ones": 0
+      }
+    },
+    "cfg": "6d99c224130d03163dae0c8fbd6de25266531a5bba5eddd9423da119f3215e90",
+    "post_sha256": "01dbbbee5d231a8acae56e4c5d7e2d3cd14053528a321786f459d3f022fed567",
+    "rtl_sha256": "8639081b2fb7c446edef52a514d63b49333e444ce21638f03bdee97dc954e0ea"
+  },
+  "pmux_case03_crossbar": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 10,
+        "zero_added": 10,
+        "explicit_ones": 0
+      },
+      "gate": {
+        "state_bits": 10,
+        "zero_added": 0,
+        "explicit_ones": 0
+      }
+    },
+    "cfg": "0a7ca9f6082735d402dd10495fd87fe00159df610dc81d58cee5d69829570926",
+    "post_sha256": "3c442e4463f5a34141dde1ab74c2fb4497a5a1af34f391f5ac6a950f29fc5da9",
+    "rtl_sha256": "bf1fc3bf6383beb007a69587d77a29ea74fb1fbdf7429fb401c0855a31c05932"
+  },
+  "pmux_case04_feedback": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 16,
+        "zero_added": 16,
+        "explicit_ones": 0
+      },
+      "gate": {
+        "state_bits": 16,
+        "zero_added": 0,
+        "explicit_ones": 0
+      }
+    },
+    "cfg": "3a0ab15a59ccdeba5625d5c9211e50fa896add87c4a52c76375aa8c612d73bff",
+    "post_sha256": "27f65a7584432bf21dd2e9ecd76ea747257093a93abeb4f58e666440d70bc554",
+    "rtl_sha256": "d668d258d804674dd1412538e7bce04d4630d02928ffe113413b536e6b9ed70f"
+  },
+  "pmux_case05_nested": {
+    "status": "PASS",
+    "returncode": 0,
+    "initialization": {
+      "gold": {
+        "state_bits": 12,
+        "zero_added": 12,
+        "explicit_ones": 0
+      },
+      "gate": {
+        "state_bits": 12,
+        "zero_added": 0,
+        "explicit_ones": 0
+      }
+    },
+    "cfg": "37318c7568f20e75f221c64e1cd8a9a3c3e1f24c408977974c4cdfe7b60e8d7c",
+    "post_sha256": "7ed2bea53890b0fa9a2b3da9b889b77cfb5571a22c77fcd761384a4d955c4876",
+    "rtl_sha256": "57d64edd3704d9d74407145080a63d06390e4a598c419a948fdea22fb1147f1d"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "priority_zero": {
+    "cases": {
+      "test1": {
+        "baseline": 288,
+        "optimized": 191,
+        "percent": 33.68055555555556
+      },
+      "test2": {
+        "baseline": 25,
+        "optimized": 16,
+        "percent": 36.0
+      },
+      "test3": {
+        "baseline": 13,
+        "optimized": 12,
+        "percent": 7.6923076923076925
+      },
+      "test4": {
+        "baseline": 36,
+        "optimized": 36,
+        "percent": 0.0
+      },
+      "pmux_case01_balanced": {
+        "baseline": 426,
+        "optimized": 259,
+        "percent": 39.201877934272304
+      },
+      "pmux_case02_pipeline": {
+        "baseline": 450,
+        "optimized": 447,
+        "percent": 0.6666666666666666
+      },
+      "pmux_case03_crossbar": {
+        "baseline": 408,
+        "optimized": 408,
+        "percent": 0.0
+      },
+      "pmux_case04_feedback": {
+        "baseline": 368,
+        "optimized": 197,
+        "percent": 46.46739130434783
+      },
+      "pmux_case05_nested": {
+        "baseline": 413,
+        "optimized": 262,
+        "percent": 36.56174334140436
+      }
+    },
+    "mean_percent": 22.252282499394934,
+    "mean_fraction": "25284778591/113627797920"
+  }
+}

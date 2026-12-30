@@ -1,0 +1,32 @@
+diff --git a/passes/opt/CMakeLists.txt b/passes/opt/CMakeLists.txt
+index f21900b2..1ea7d35d 100644
+--- a/passes/opt/CMakeLists.txt
++++ b/passes/opt/CMakeLists.txt
+@@ -91,3 +91,5 @@ yosys_pass(peepopt
+ 	peepopt.cc
+ 	${PMGEN_peepopt_OUTPUT}
+ )
++
++yosys_pass(pmux_opt pmux_opt.cc)
+diff --git a/techlibs/intel/synth_intel.cc b/techlibs/intel/synth_intel.cc
+index 3a229fbf..670159e8 100644
+--- a/techlibs/intel/synth_intel.cc
++++ b/techlibs/intel/synth_intel.cc
+@@ -197,6 +197,7 @@ struct SynthIntelPass : public ScriptPass {
+ 
+ 		if (check_label("coarse")) {
+ 			run("proc");
++			run("pmux_opt -init-zero");
+ 			if (flatten || help_mode) {
+ 				run("check");
+ 				run("flatten", "(skip if -noflatten)");
+@@ -235,6 +236,9 @@ struct SynthIntelPass : public ScriptPass {
+ 			run("opt_clean");
+ 		}
+ 
++		if (check_label("pmux_opt"))
++			run("pmux_opt");
++
+ 		if (!nobram && check_label("map_bram", "(skip if -nobram)")) {
+ 				if (family_opt == "cycloneiv" ||
+ 				    family_opt == "cycloneive" ||
